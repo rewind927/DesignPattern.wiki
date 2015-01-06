@@ -5,5 +5,5 @@
 ### Example:
 Duck
 ![](https://github.com/rewind927/DesignPattern/blob/master/uml/strategy/strategy_dev.png)
-Use Strategy Pattern
+### Use Strategy Pattern:
 ![](https://github.com/rewind927/DesignPattern/blob/master/uml/strategy/strategy.png)
