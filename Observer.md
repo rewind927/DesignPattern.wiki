@@ -1,4 +1,4 @@
-Intent:
+### Intent:
 Subject maintains a list of its dependents, called observers, and notifies them automatically of any state changes, usually by calling one of their methods. 
 
 ### Structure:
@@ -10,3 +10,6 @@ News Station
 
 ### Use Observer Pattern:
 ![](http://www.gliffy.com/go/publish/image/6918945/L.png)
+
+### Reference:
+http://en.wikipedia.org/wiki/Observer_pattern
