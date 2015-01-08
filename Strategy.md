@@ -7,7 +7,7 @@ Strategy lets the algorithm vary independently from clients that use it.
 
 ### Example:
 Duck
-![](http://www.gliffy.com/go/publish/image/6899887/L.png)
+![](https://github.com/rewind927/DesignPattern/blob/master/uml/strategy/strategy_dev.png)
 
 #### Use Strategy Pattern:
-![](http://www.gliffy.com/go/publish/image/6899849/L.png)
+![](https://github.com/rewind927/DesignPattern/blob/master/uml/strategy/strategy.png)
