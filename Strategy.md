@@ -11,3 +11,6 @@ Duck
 
 #### Use Strategy Pattern:
 ![](http://www.gliffy.com/go/publish/image/6899849/L.png)
+
+#### Reference:
+http://en.wikipedia.org/wiki/Strategy_pattern#Strategy_and_open.2Fclosed_principle
