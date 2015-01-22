@@ -11,3 +11,6 @@ StarBuzz
 
 ### Use Template method Pattern:
 ![](http://www.gliffy.com/go/publish/image/6918057/L.png)
+
+### Reference:
+http://en.wikipedia.org/wiki/Template_method_pattern
