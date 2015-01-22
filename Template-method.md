@@ -14,3 +14,6 @@ StarBuzz
 
 ### Reference:
 http://en.wikipedia.org/wiki/Template_method_pattern
+
+### Question:
+1. [What difference between template method pattern and strategy pattern](http://stackoverflow.com/questions/669271/what-is-the-difference-between-the-template-method-and-the-strategy-patterns)?
