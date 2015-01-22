@@ -18,7 +18,7 @@ Welcome to the DesignPattern wiki!
 * [Eclipse](https://eclipse.org/downloads/)
 
 #### 2.Clone this repository
-git clone git@github.com:rewind927/DesignPattern.git
+<pre><code>git clone git@github.com:rewind927/DesignPattern.git</pre></code>
 #### 3.Import this project
 * [How to import this project by IntelliJ](https://github.com/rewind927/DesignPattern/wiki/How-to-import-this-project-by-IntelliJ)
 
