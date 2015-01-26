@@ -29,33 +29,43 @@ Welcome to the DesignPattern wiki!
 ### Pattern List:
 
 #### Creational
-*  Abstract Factory
-*  Builder
-*  Factory Method
-*  Prototype
-*  Singleton
+- [ ]  Abstract Factory
+- [ ]  Builder
+- [ ]  Factory Method
+- [ ]  Prototype
+- [ ]  Singleton
 
 #### Structural
-*  Adapter
-*  Bridge
-*  Composite
-*  Decorator
-*  Facade
-*  Flyweight
-*  Proxy
+- [ ]  Adapter
+- [ ]  Bridge
+- [ ]  Composite
+- [ ]  Decorator
+- [ ]  Facade
+- [ ]  Flyweight
+- [ ]  Proxy
 
 #### Behavioral
-*  Chain of responsibility
-*  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
-*  Interpreter
-*  Iterator
-*  Mediator
-*  Memento
-*  State
-*  [Observer](https://github.com/rewind927/DesignPattern/wiki/Observer)
-*  [Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy)
-*  [Template method](https://github.com/rewind927/DesignPattern/wiki/Template-method)
-*  Visitor
+- [ ]  Chain of responsibility
+- [ ]  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
+- [ ]  Interpreter
+- [ ]  Iterator
+- [ ]  Mediator
+- [ ]  Memento
+- [ ]  State
+- [x]  [Observer](https://github.com/rewind927/DesignPattern/wiki/Observer)
+- [x]  [Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy)
+- [x]  [Template method](https://github.com/rewind927/DesignPattern/wiki/Template-method)
+- [ ]  Visitor
+
+#### Metting List
+Date | Speaker | Topic |
+-----|---------|-------|
+2015/01/23|Ryan Wang|Strategy,Template method,Observer
+2015/01/30|| 
+2015/02/06|| 
+2015/02/13||
+2015/03/06|| 
+2015/03/13||
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
