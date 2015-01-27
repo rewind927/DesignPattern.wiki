@@ -63,7 +63,7 @@ Date | Speaker | Topic |
 2015/01/23|Ryan Wang|Strategy,Template method,Observer
 2015/01/30|| 
 2015/02/06|| 
-2015/02/12||Kami|Bridge, Facade
+2015/02/12|Kami|Bridge, Facade
 2015/03/06|Zoey, Ken|Composite, Command, Singleton, Factory Method
 2015/03/13||
 
