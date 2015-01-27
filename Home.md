@@ -65,7 +65,7 @@ Date | Speaker | Topic |
 2015/02/06|| 
 2015/02/12|Kami|Bridge, Facade
 2015/03/06|Zoey, Ken|Composite, Command, Singleton, Factory Method
-2015/03/13|Karen|Abstract Factory, Builder
+2015/03/13|Karen|Abstract Factory, State
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
