@@ -45,7 +45,7 @@ Welcome to the DesignPattern wiki!
 - [ ]  Proxy
 
 #### Behavioral
-- [ ]  Chain of responsibility
+- [ ]  [Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility)
 - [ ]  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
 - [ ]  Interpreter
 - [ ]  Iterator
@@ -60,7 +60,7 @@ Welcome to the DesignPattern wiki!
 #### Metting List
 Date | Speaker | Topic |
 -----|---------|-------|
-2015/01/23|Ryan Wang|Strategy,Template method,Observer
+2015/01/23|Ryan|Strategy,Template method,Observer
 2015/01/30|| 
 2015/02/06|| 
 2015/02/12|Kami|Bridge, Facade
