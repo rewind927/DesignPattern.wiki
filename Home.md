@@ -36,7 +36,7 @@ Welcome to the DesignPattern wiki!
 - [ ]  Singleton
 
 #### Structural
-- [ ]  Adapter
+- [ ]  [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
 - [ ]  Bridge
 - [ ]  Composite
 - [ ]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
