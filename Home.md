@@ -39,7 +39,7 @@ Welcome to the DesignPattern wiki!
 - [ ]  Adapter
 - [ ]  Bridge
 - [ ]  Composite
-- [ ]  Decorator
+- [ ]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
 - [ ]  Facade
 - [ ]  Flyweight
 - [ ]  Proxy
