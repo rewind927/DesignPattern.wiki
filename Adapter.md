@@ -20,3 +20,4 @@ use interface
 ![](http://www.gliffy.com/go/publish/image/6934535/L.png)
 ### Reference:
 http://en.wikipedia.org/wiki/Adapter_pattern
+http://www.journaldev.com/1487/adapter-design-pattern-in-java-example-tutorial
