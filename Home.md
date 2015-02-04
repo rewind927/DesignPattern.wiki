@@ -60,12 +60,12 @@ Welcome to the DesignPattern wiki!
 #### Metting List
 Date | Speaker | Topic |
 -----|---------|-------|
-2015/01/23|Ryan|Strategy,Template method,Observer
-2015/01/30|| 
-2015/02/06|| 
+2015/01/23|Ryan|Strategy, Template method, Observer 
+2015/02/06|Ryan|Chain of responsibility, Adapter, Decorator
 2015/02/12|Kami|Bridge, Facade
 2015/03/06|Zoey, Ken|Composite, Command, Singleton, Factory Method
 2015/03/13|Karen|Builder, State
+2015/03/20||
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
