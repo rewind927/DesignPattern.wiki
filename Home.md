@@ -61,7 +61,7 @@ Welcome to the DesignPattern wiki!
 Date | Speaker | Topic |
 -----|---------|-------|
 2015/01/23|Ryan|Strategy, Template method, Observer 
-2015/02/06|Ryan|Chain of responsibility, Adapter, Decorator
+2015/02/06|Ryan|Chain of responsibility, Adapter, Decorator, Memento
 2015/02/12|Kami|Bridge, Facade
 2015/03/06|Zoey, Ken|Composite, Command, Singleton, Factory Method
 2015/03/13|Karen|Builder, State
