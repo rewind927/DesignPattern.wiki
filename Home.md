@@ -66,8 +66,8 @@ Date | Speaker | Topic |
 2015/03/06|Zoey|Composite, Command
 2015/03/20|Ken|Singleton, Factory Method
 2015/03/27|Daniel|Iterator, Visitor
-2015/04/03|Ascii|Flyweight, Abstract factory
-2015/04/10|Karen|Builder, State
+2015/04/10|Ascii|Flyweight, Abstract factory
+2015/04/17|Karen|Builder, State
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
