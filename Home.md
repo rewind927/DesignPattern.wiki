@@ -36,7 +36,7 @@ Welcome to the DesignPattern wiki!
 - [ ]  Singleton
 
 #### Structural
-- [ ]  [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
+- [x]  [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
 - [ ]  Bridge
 - [ ]  Composite
 - [ ]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
@@ -45,7 +45,7 @@ Welcome to the DesignPattern wiki!
 - [ ]  Proxy
 
 #### Behavioral
-- [ ]  [Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility)
+- [x]  [Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility)
 - [ ]  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
 - [ ]  Interpreter
 - [ ]  Iterator
