@@ -62,13 +62,15 @@ Date | Speaker | Topic |
 -----|---------|-------|
 2015/01/23|Ryan|[Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy), [Template method](https://github.com/rewind927/DesignPattern/wiki/Template-method), [Observer]((https://github.com/rewind927/DesignPattern/wiki/Observer)) 
 2015/02/06|Ryan|[Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility), [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
-2015/02/12||
+2015/02/12|Ethan|[Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator),[Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
 2015/03/06|Zoey|Composite, Command
 2015/03/13|Kami|Bridge, Facade
 2015/03/20|Ken|Singleton, Factory Method
 2015/03/27|Daniel|Iterator, Visitor
 2015/04/10|Ascii|Flyweight, Abstract factory
 2015/04/17|Karen|Builder, State
+2015/04/24|Wendy|Mediator, Interpreter
+2015/05/08|Jason|Proxy, Prototype
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
