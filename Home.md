@@ -64,10 +64,10 @@ Date | Speaker | Topic |
 2015/02/06|Ryan|[Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility), [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter), [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator), [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
 2015/02/12|Kami|Bridge, Facade
 2015/03/06|Zoey|Composite, Command
-2015/03/13|Karen|Builder, State
 2015/03/20|Ken|Singleton, Factory Method
 2015/03/27|Daniel|Iterator, Visitor
 2015/04/03|Ascii|Flyweight, Abstract factory
+2015/04/10|Karen|Builder, State
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
