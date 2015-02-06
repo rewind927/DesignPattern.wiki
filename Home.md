@@ -66,6 +66,7 @@ Date | Speaker | Topic |
 2015/03/06|Zoey|Composite, Command
 2015/03/13|Karen|Builder, State
 2015/03/20|Ken|Singleton, Factory Method
+2015/03/27|Daniel|Iterator, Visitor
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
