@@ -6,6 +6,7 @@ Attach additional responsibilities to an object dynamically. Decorators provide 
 
 ### Example:
 Burger Queen
+![](https://www.lucidchart.com/publicSegments/view/54db8419-2804-46d2-8bbb-56f80a00816a/image.png)
 
 #### Reference:
 http://en.wikipedia.org/wiki/Decorator_pattern
