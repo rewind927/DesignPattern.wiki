@@ -12,4 +12,4 @@ CompositeMain
 
 
 ### Reference:
-http://en.wikipedia.org/wiki/Command_pattern
+http://en.wikipedia.org/wiki/Composite_pattern
