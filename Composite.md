@@ -8,6 +8,11 @@ Implementing the composite pattern lets clients treat individual objects and com
 ### Example:
 CompositeMain
 
+![](https://dl.dropboxusercontent.com/u/68104790/composite_example.jpg)
+
+
+### Use Composite Pattern:
+
 ![](https://dl.dropboxusercontent.com/u/68104790/composite_uml.jpg)
 
 ### Reference:
