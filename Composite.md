@@ -10,7 +10,7 @@ CompositeMain
 
 
 ### Use Composite Pattern:
-
+![](https://dl.dropboxusercontent.com/u/68104790/composite_uml.jpg)
 
 ### Reference:
 http://en.wikipedia.org/wiki/Composite_pattern
