@@ -22,6 +22,9 @@ Welcome to the DesignPattern wiki!
 #### 3.Import this project
 * [How to import this project by IntelliJ](https://github.com/rewind927/DesignPattern/wiki/How-to-import-this-project-by-IntelliJ)
 
+### UML tools
+* [UML online tool](https://www.lucidchart.com/)
+
 ### Book List:
 * [Design Patterns](http://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612)
 * [Head First Design Patterns](http://shop.oreilly.com/product/9780596007126.do)
@@ -39,7 +42,7 @@ Welcome to the DesignPattern wiki!
 - [x]  [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
 - [ ]  Bridge
 - [ ]  Composite
-- [ ]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
+- [x]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
 - [ ]  Facade
 - [ ]  Flyweight
 - [ ]  Proxy
@@ -50,7 +53,7 @@ Welcome to the DesignPattern wiki!
 - [ ]  Interpreter
 - [ ]  Iterator
 - [ ]  Mediator
-- [ ]  [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
+- [x]  [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
 - [ ]  State
 - [x]  [Observer](https://github.com/rewind927/DesignPattern/wiki/Observer)
 - [x]  [Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy)
