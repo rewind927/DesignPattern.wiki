@@ -40,16 +40,16 @@ Welcome to the DesignPattern wiki!
 
 #### Structural
 - [x]  [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
-- [ ]  Bridge
-- [ ]  Composite
+- [x]  [Bridge](https://github.com/rewind927/DesignPattern/wiki/Bridge)
+- [x]  [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite)
 - [x]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
-- [ ]  Facade
+- [x]  [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
 - [ ]  Flyweight
 - [ ]  Proxy
 
 #### Behavioral
 - [x]  [Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility)
-- [ ]  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
+- [x]  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
 - [ ]  Interpreter
 - [ ]  Iterator
 - [ ]  Mediator
@@ -65,9 +65,9 @@ Date | Speaker | Topic |
 -----|---------|-------|
 2015/01/23|Ryan|[Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy), [Template method](https://github.com/rewind927/DesignPattern/wiki/Template-method), [Observer]((https://github.com/rewind927/DesignPattern/wiki/Observer)) 
 2015/02/06|Ryan|[Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility), [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
-2015/02/12|Ethan|[Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator),[Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
-2015/03/12|Kami|Bridge, Facade
-2015/03/19|Ken,Zoey|Singleton, Factory Method ,Composite, Command
+2015/02/12|Ethan|[Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator), [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
+2015/03/12|Kami|[Bridge](https://github.com/rewind927/DesignPattern/wiki/Bridge), [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
+2015/03/19|Ken, Zoey|Singleton, Factory Method, [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite), Command
 2015/03/26|Daniel|Iterator, Visitor
 2015/04/10|Ascii|Flyweight, Abstract factory
 2015/04/17|Karen|Builder, State
