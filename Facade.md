@@ -9,7 +9,7 @@ Provide a unified interface to a set of interfaces in a subsystem. Facade define
 
 ![](https://dl.dropboxusercontent.com/u/57531479/facade_example.png)
 
-### Use Bridge Pattern:
+### Use Facade Pattern:
 
 ![](https://dl.dropboxusercontent.com/u/57531479/facade_uml.png)
 
