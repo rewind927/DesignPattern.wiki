@@ -34,7 +34,7 @@ Welcome to the DesignPattern wiki!
 #### Creational
 - [ ]  Abstract Factory
 - [ ]  Builder
-- [ ]  Factory Method
+- [x]  [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod)
 - [ ]  Prototype
 - [x]  [Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton)
 
@@ -67,7 +67,7 @@ Date | Speaker | Topic |
 2015/02/06|Ryan|[Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility), [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
 2015/02/12|Ethan|[Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator), [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
 2015/03/12|Kami|[Bridge](https://github.com/rewind927/DesignPattern/wiki/Bridge), [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
-2015/03/19|Ken, Zoey|[Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton), Factory Method, [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite), [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
+2015/03/19|Ken, Zoey|[Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton), [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod), [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite), [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
 2015/03/26|Daniel|Iterator, Visitor
 2015/04/10|Ascii|Flyweight, Abstract factory
 2015/04/17|Karen|Builder, State
