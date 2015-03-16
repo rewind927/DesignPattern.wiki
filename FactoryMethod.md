@@ -4,5 +4,8 @@ Define an interface for creating an object, but let subclasses decide which clas
 ###Strueture:
 ![](http://i.imgur.com/KnWckF8.png?1)
 
+###Use Factory Method Pattern
+![](http://i.imgur.com/KoJIiqQ.png?1)
+
 ###Reference:
 [http://en.wikipedia.org/wiki/Factory_method_pattern](http://en.wikipedia.org/wiki/Factory_method_pattern)
