@@ -69,7 +69,7 @@ Date | Speaker | Topic |
 2015/03/12|Kami|[Bridge](https://github.com/rewind927/DesignPattern/wiki/Bridge), [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
 2015/03/19|Ken, Zoey|[Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton), [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod), [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite), [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
 2015/03/26|Daniel|Iterator, Visitor
-2015/04/10|Ascii|Flyweight, Abstract factory
+2015/04/10|Ascii|Flyweight, Abstract Factory, Simple Factory
 2015/04/17|Karen|Builder, State
 2015/04/24|Wendy|Mediator, Interpreter
 2015/05/08|Jason|Proxy, Prototype
