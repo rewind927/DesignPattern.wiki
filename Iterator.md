@@ -1,0 +1,1 @@
+![](http://openhome.cc/Gossip/DesignPattern/images/Iterator-1.jpg)
