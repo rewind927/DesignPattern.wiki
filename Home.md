@@ -51,14 +51,14 @@ Welcome to the DesignPattern wiki!
 - [x]  [Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility)
 - [x]  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
 - [ ]  Interpreter
-- [ ]  Iterator
+- [ ]  [Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator)
 - [ ]  Mediator
 - [x]  [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
 - [ ]  State
 - [x]  [Observer](https://github.com/rewind927/DesignPattern/wiki/Observer)
 - [x]  [Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy)
 - [x]  [Template method](https://github.com/rewind927/DesignPattern/wiki/Template-method)
-- [ ]  Visitor
+- [ ]  [Visitor](https://github.com/rewind927/DesignPattern/wiki/Visitor)
 
 #### Metting List
 Date | Speaker | Topic |
@@ -68,7 +68,7 @@ Date | Speaker | Topic |
 2015/02/12|Ethan|[Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator), [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
 2015/03/12|Kami|[Bridge](https://github.com/rewind927/DesignPattern/wiki/Bridge), [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
 2015/03/19|Ken, Zoey|[Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton), [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod), [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite), [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
-2015/03/26|Daniel|Iterator, Visitor
+2015/03/26|Daniel|[Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator), [Visitor](https://github.com/rewind927/DesignPattern/wiki/Visitor)
 2015/04/10|Ascii|Flyweight, Abstract Factory, Simple Factory
 2015/04/17|Karen|Builder, State
 2015/04/24|Wendy|Mediator, Interpreter
