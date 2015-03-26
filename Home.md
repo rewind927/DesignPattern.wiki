@@ -68,11 +68,11 @@ Date | Speaker | Topic |
 2015/02/12|Ethan|[Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator), [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
 2015/03/12|Kami|[Bridge](https://github.com/rewind927/DesignPattern/wiki/Bridge), [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
 2015/03/19|Ken, Zoey|[Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton), [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod), [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite), [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
-2015/04/10|Daniel|[Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator), [Visitor](https://github.com/rewind927/DesignPattern/wiki/Visitor)
-2015/04/17|Ascii|Flyweight, Abstract Factory, Simple Factory
-2015/04/24|Karen|Builder, State
-2015/05/08|Wendy|Mediator, Interpreter
-2015/05/15|Jason|Proxy, Prototype
+2015/04/02|Daniel|[Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator), [Visitor](https://github.com/rewind927/DesignPattern/wiki/Visitor)
+2015/04/10|Ascii|Flyweight, Abstract Factory, Simple Factory
+2015/04/17|Karen|Builder, State
+2015/04/24|Wendy|Mediator, Interpreter
+2015/05/08|Jason|Proxy, Prototype
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
