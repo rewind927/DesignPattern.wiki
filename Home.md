@@ -32,7 +32,7 @@ Welcome to the DesignPattern wiki!
 ### Pattern List:
 
 #### Creational
-- [ ]  Abstract Factory
+- [x]  Abstract Factory
 - [ ]  Builder
 - [x]  [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod)
 - [ ]  Prototype
@@ -44,7 +44,7 @@ Welcome to the DesignPattern wiki!
 - [x]  [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite)
 - [x]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
 - [x]  [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
-- [ ]  Flyweight
+- [x]  Flyweight
 - [ ]  Proxy
 
 #### Behavioral
