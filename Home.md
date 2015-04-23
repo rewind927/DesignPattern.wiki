@@ -50,9 +50,9 @@ Welcome to the DesignPattern wiki!
 #### Behavioral
 - [x]  [Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility)
 - [x]  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
-- [ ]  Interpreter
-- [ ]  [Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator)
-- [ ]  Mediator
+- [x]  [Interpreter](https://github.com/rewind927/DesignPattern/wiki/Interpreter)
+- [x]  [Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator)
+- [x]  [Mediator](https://github.com/rewind927/DesignPattern/wiki/Mediator)
 - [x]  [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
 - [ ]  State
 - [x]  [Observer](https://github.com/rewind927/DesignPattern/wiki/Observer)
