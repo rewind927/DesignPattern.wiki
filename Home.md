@@ -33,7 +33,7 @@ Welcome to the DesignPattern wiki!
 
 #### Creational
 - [x]  [Abstract Factory](https://github.com/rewind927/DesignPattern/wiki/AbstractFactory)
-- [ ]  Builder
+- [x]  Builder
 - [x]  [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod)
 - [ ]  Prototype
 - [x]  [Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton)
@@ -54,11 +54,11 @@ Welcome to the DesignPattern wiki!
 - [x]  [Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator)
 - [x]  [Mediator](https://github.com/rewind927/DesignPattern/wiki/Mediator)
 - [x]  [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
-- [ ]  State
+- [x]  State
 - [x]  [Observer](https://github.com/rewind927/DesignPattern/wiki/Observer)
 - [x]  [Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy)
 - [x]  [Template method](https://github.com/rewind927/DesignPattern/wiki/Template-method)
-- [ ]  [Visitor](https://github.com/rewind927/DesignPattern/wiki/Visitor)
+- [x]  [Visitor](https://github.com/rewind927/DesignPattern/wiki/Visitor)
 
 #### Metting List
 Date | Speaker | Topic |
