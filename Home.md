@@ -72,7 +72,7 @@ Date | Speaker | Topic |
 2015/04/10|Ascii|Flyweight, Abstract Factory, Simple Factory
 2015/04/17|Karen|Builder, State
 2015/04/30|Wendy|[Mediator](https://github.com/rewind927/DesignPattern/wiki/Mediator), [Interpreter](https://github.com/rewind927/DesignPattern/wiki/Interpreter)
-2015/05/08|Jason|Proxy, Prototype
+2015/05/11|Jason|Proxy, Prototype
 
 ### Reference:
 1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
