@@ -35,7 +35,7 @@ Welcome to the DesignPattern wiki!
 - [x]  [Abstract Factory](https://github.com/rewind927/DesignPattern/wiki/AbstractFactory)
 - [x]  Builder
 - [x]  [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod)
-- [ ]  Prototype
+- [ ]  [Prototype](https://github.com/rewind927/DesignPattern/wiki/prototype)
 - [x]  [Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton)
 
 #### Structural
@@ -45,7 +45,7 @@ Welcome to the DesignPattern wiki!
 - [x]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
 - [x]  [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
 - [x]  [Flyweight](https://github.com/rewind927/DesignPattern/wiki/Flyweight)
-- [ ]  Proxy
+- [ ]  [Proxy](https://github.com/rewind927/DesignPattern/wiki/proxy)
 
 #### Behavioral
 - [x]  [Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility)
