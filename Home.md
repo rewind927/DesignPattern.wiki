@@ -1,67 +1,79 @@
-# Android Study
+Welcome to the DesignPattern wiki!
 
 ### Purpose:
-希望大家藉由研究他人所撰寫的元件提升自己的開發能力，主要精神是在於如何從開發者的角度撰寫元件，而不是使用者的角度去使用元件，
-所以這次的讀書會內容會專注於如何創造以及建構，而非教大家如何使用這個套件，
-最後，透過一些簡化的 code 讓大家了解到第三方元件的核心創作理念。
+希望大家能夠透過實際動手寫幾個小例子,來了解 design pattern 的精神,並且透過讀書會的方式多多交流對 design pattern 的想法
 
 ### How to use:
-這個 repository 分成兩個分支
-* master: pratice 的參考範例，讓大家透過簡單的 code 來練習，了解第三方套件的核心
-* practice: 讀書會練習的題目。
+這個 repository 分成三個分支
+* master: 將 dev 的問題使用 design pattern 來改寫,提供大家參考用
+* practice: 用來讀書會練習的題目,其中有部分的 code 已經使用 design pattern 改寫,另外一部分,拿來當作練習;
+適合初學者練習使用
+* dev: 還沒使用 design pattern 重構前的問題,讓大家先看到問題,進而從中發想該如何使用 design pattern 來重構;
+如果覺得對自己的實力有信心,不妨試著從這個 branch 開始進行重構
 
 ### Preparation:
 #### 1.IDE 
-Android Studio
-* [Android Studio](https://developer.android.com/sdk/index.html)
+兩者擇一,建議使用 IntelliJ
+* [IntelliJ](https://www.jetbrains.com/idea/)
+* [Eclipse](https://eclipse.org/downloads/)
 
 #### 2.Clone this repository
-<pre><code>git@github.com:rewind927/AndroidStudySession.git</pre></code>
+<pre><code>git clone git@github.com:rewind927/DesignPattern.git</pre></code>
 #### 3.Import this project
+* [How to import this project by IntelliJ](https://github.com/rewind927/DesignPattern/wiki/How-to-import-this-project-by-IntelliJ)
+
+### UML tools
+* [UML online tool](https://www.lucidchart.com/)
 
 ### Book List:
-* [awesome-android-ui](https://github.com/wasabeef/awesome-android-ui)
+* [Design Patterns](http://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612)
+* [Head First Design Patterns](http://shop.oreilly.com/product/9780596007126.do)
 
-### Agenda
-https://docs.google.com/spreadsheets/d/1G9dRTedkNuoaW34fEf_szSTRbsVUrSXr1z0qlfWg_V4/edit#gid=0
+### Pattern List:
 
+#### Creational
+- [x]  [Abstract Factory](https://github.com/rewind927/DesignPattern/wiki/AbstractFactory)
+- [x]  Builder
+- [x]  [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod)
+- [x]  [Prototype](https://github.com/rewind927/DesignPattern/wiki/prototype)
+- [x]  [Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton)
 
-Date | Speaker | Topic | Slide |
------|---------|-------|--------|
-2015/5/15|Ryan|[CircularFloatingActionMenu](https://github.com/oguzbilgener/CircularFloatingActionMenu)|[CircularFloatingActionMenu](https://docs.google.com/presentation/d/1l9WslPOaDXufh9w5Sa1OY8ghXioEhtELTYoosKHsTXc/edit?usp=sharing)
-2015/5/22|Johnny|[Material Ripple Layout](https://github.com/balysv/material-ripple)|
-2015/5/29|Ethan|[ObservableScrollView](https://github.com/ksoichiro/Android-ObservableScrollView)|
-2015/6/5|Kami|[FloatLabelLayout](https://gist.github.com/chrisbanes/11247418)|
-2015/6/12|Ken|[FloatActionButton](https://github.com/makovkastar/FloatingActionButton)|
-2015/6/19	|Daniel	|[AndroidViewHover](	https://github.com/daimajia/AndroidViewHover)|
-2015/6/26	|Zoey	|[GoogleProgressBar](	https://github.com/jpardogo/GoogleProgressBar)|
-2015/7/3	|Ascii	|[Pull-to-Refresh.Rentals-Android](	https://github.com/Yalantis/Pull-to-Refresh.Rentals-Android)|
-2015/7/10	|Karen	|[SwipeMenuListView](	https://github.com/baoyongzhang/SwipeMenuListView)|
-2015/7/17	|Wendy	|[AsymmetricGridView](	https://github.com/felipecsl/AsymmetricGridView)|
-2015/7/24	|Jason	|[Swipecards](	https://github.com/Diolor/Swipecards)|
-2015/7/31	|Ryan	|[FlipViewPager.Draco](	https://github.com/Yalantis/FlipViewPager.Draco)|
-2015/8/7	|Johnny	|[CircleIndicator](	https://github.com/ongakuer/CircleIndicator)|
-2015/8/14	|Ethan	|[ShowcaseView](	https://github.com/amlcurran/ShowcaseView)|
-2015/8/21	|Kami	|[DraggablePanel](	https://github.com/pedrovgs/DraggablePanel)|
-2015/8/28	|Ken	|[InboxLayout](	https://github.com/zhaozhentao/InboxLayout)|
-2015/9/4	|Zoey	|[android-crop](	https://github.com/jdamcd/android-crop)|
-2015/9/11	|Daniel	|[FreeFlow](	https://github.com/Comcast/FreeFlow)|
-2015/9/18	|Ascii	|[SpringIndicator](	https://github.com/chenupt/SpringIndicator)|
-2015/9/25	|Karen	|[android-process-button](	https://github.com/dmytrodanylyk/android-process-button)|
-2015/10/2	|Wendy	|[SwipeListView](	https://github.com/47deg/android-swipelistview)|
-2015/10/9	|Jason	|[StickyListHeaders](	https://github.com/emilsjolander/StickyListHeaders)|
-2015/10/16	|Ryan	|[CircleImageView](	https://github.com/hdodenhof/CircleImageView)|
-2015/10/23	|Johnny	|[ArcAnimator](	https://github.com/asyl/ArcAnimator)|
-2015/10/30	|Ethan	|[AndroidImageSlider](	https://github.com/daimajia/AndroidImageSlider)|
-2015/11/6	|Kami	|[ParallaxPagerTransformer](	https://github.com/xgc1986/ParallaxPagerTransformer)|
-2015/11/13	|Ken	|[FlabbyListView](	https://github.com/jpardogo/FlabbyListView)|
-2015/11/20	|Zoey	|[DiscreteSeekBar](	https://github.com/AnderWeb/discreteSeekBar)|
-2015/11/27	|Daniel	|[CircularReveal](	https://github.com/ozodrukh/CircularReveal)|
-2015/12/4	|Ascii	|[Shimmer for Android](	https://github.com/facebook/shimmer-android)|
-2015/12/11	|Karen	|[Context-Menu.Android](	https://github.com/Yalantis/Context-Menu.Android)|
-2015/12/18	|Wendy	|[DialogPlus](	https://github.com/orhanobut/dialogplus)|
-2015/12/25	|Jason	|[EtsyBlur](	https://github.com/Manabu-GT/EtsyBlur)|
+#### Structural
+- [x]  [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
+- [x]  [Bridge](https://github.com/rewind927/DesignPattern/wiki/Bridge)
+- [x]  [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite)
+- [x]  [Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator)
+- [x]  [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
+- [x]  [Flyweight](https://github.com/rewind927/DesignPattern/wiki/Flyweight)
+- [x]  [Proxy](https://github.com/rewind927/DesignPattern/wiki/proxy)
 
+#### Behavioral
+- [x]  [Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility)
+- [x]  [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
+- [x]  [Interpreter](https://github.com/rewind927/DesignPattern/wiki/Interpreter)
+- [x]  [Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator)
+- [x]  [Mediator](https://github.com/rewind927/DesignPattern/wiki/Mediator)
+- [x]  [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
+- [x]  State
+- [x]  [Observer](https://github.com/rewind927/DesignPattern/wiki/Observer)
+- [x]  [Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy)
+- [x]  [Template method](https://github.com/rewind927/DesignPattern/wiki/Template-method)
+- [x]  [Visitor](https://github.com/rewind927/DesignPattern/wiki/Visitor)
+
+#### Metting List
+Date | Speaker | Topic |
+-----|---------|-------|
+2015/01/23|Ryan|[Strategy](https://github.com/rewind927/DesignPattern/wiki/Strategy), [Template method](https://github.com/rewind927/DesignPattern/wiki/Template-method), [Observer](https://github.com/rewind927/DesignPattern/wiki/Observer) 
+2015/02/06|Ryan|[Chain of responsibility](https://github.com/rewind927/DesignPattern/wiki/Chain-of-Resposibility), [Adapter](https://github.com/rewind927/DesignPattern/wiki/Adapter)
+2015/02/12|Ethan|[Decorator](https://github.com/rewind927/DesignPattern/wiki/Decorator), [Memento](https://github.com/rewind927/DesignPattern/wiki/Memento)
+2015/03/12|Kami|[Bridge](https://github.com/rewind927/DesignPattern/wiki/Bridge), [Facade](https://github.com/rewind927/DesignPattern/wiki/Facade)
+2015/03/19|Ken, Zoey|[Singleton](https://github.com/rewind927/DesignPattern/wiki/Singleton), [Factory Method](https://github.com/rewind927/DesignPattern/wiki/FactoryMethod), [Composite](https://github.com/rewind927/DesignPattern/wiki/Composite), [Command](https://github.com/rewind927/DesignPattern/wiki/Command)
+2015/04/02|Daniel|[Iterator](https://github.com/rewind927/DesignPattern/wiki/Iterator), [Visitor](https://github.com/rewind927/DesignPattern/wiki/Visitor)
+2015/04/10|Ascii|Flyweight, Abstract Factory, Simple Factory
+2015/04/17|Karen|Builder, State
+2015/04/30|Wendy|[Mediator](https://github.com/rewind927/DesignPattern/wiki/Mediator), [Interpreter](https://github.com/rewind927/DesignPattern/wiki/Interpreter)
+2015/05/11|Jason|[Proxy](https://github.com/rewind927/DesignPattern/wiki/proxy), [Prototype](https://github.com/rewind927/DesignPattern/wiki/prototype)
 
 ### Reference:
-* [awesome-android-ui](https://github.com/wasabeef/awesome-android-ui)
+1. [Head First Design Patterns](http://www.headfirstlabs.com/books/hfdp/)
+2. [iluwatar java-design-patterns](https://github.com/iluwatar/java-design-patterns)
